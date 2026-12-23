@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajedrez SQL</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Ajedrez SQL</h1>
+      <p id="room-info">Conectando...</p>
+    </div>
+    <div class="header-actions">
+      <button id="copy-link">Copiar enlace de sala</button>
+      <button id="reset-btn">Reiniciar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="board-wrap">
+      <div id="status-bar">Esperando estado...</div>
+      <div id="board"></div>
+    </section>
+
+    <section class="console-wrap">
+      <div id="output" aria-live="polite"></div>
+      <form id="sql-form">
+        <input
+          id="sql-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Ej: UPDATE peon SET posicion = 'e4' WHERE posicion = 'e2';"
+        />
+        <button type="submit">Ejecutar</button>
+      </form>
+      <p class="hint">
+        Prueba también: <code>SELECT * FROM piezas WHERE color = 'blancas';</code>
+      </p>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "ajedrez-sql-",
+  "version": "1.0.0",
+  "description": "jugar ajedrez escribiendo sql",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Victorhub6/Ajedrez-SQL-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Victorhub6/Ajedrez-SQL-/issues"
+  },
+  "homepage": "https://github.com/Victorhub6/Ajedrez-SQL-#readme",
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  }
+}
